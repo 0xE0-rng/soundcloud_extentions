@@ -18,15 +18,27 @@ Greasemonkey script so sort Soundcloud search results by likes
 
 ## Features
 - sort by **Likes**
-- sort by **Repots**
+- sort by **Reposts**
+- restore **Default Order**
+- toggle to filter **SoundCloud Go+** entries
 - **Autoscroll** to bottom a couple of times to preload songs in the UI
 
 ## Limitations
 - Only the visible DOM will be sorted, so the songs have to be loaded to be sorted. For this reason the autoscroll button exists
-- Only works on the soundcloud search page so far (no artist pages)
+- Only works on SoundCloud search pages (tracks, albums, playlists, all results; not on people search or artist pages)
 - the playlist will remain unchanged
 
-## Plannes Features
+## Planned Features
 * sort any page
 * filter reposts on Feed page
+
+## Changelog
+### 0.29
+- Disabled extension on `/search/people` and non-search pages (cleans up controls on SPA navigation)
+- Fixed sorting on album (`/search/albums`) and playlist (`/search/sets`) search pages
+- Fixed count parsing for `K`/`M` suffixes, locales (`.` and `,`), and zero-count entries
+- Fixed DOM reordering and cross-browser dropdown handling
+- Added **default order** option to restore original SoundCloud sorting
+- Added **Go+** toggle to filter SoundCloud Go+ tracks, albums, and playlist entries
+
 
