@@ -28,10 +28,6 @@ Greasemonkey script so sort Soundcloud search results by likes
 - Only works on SoundCloud search pages (tracks, albums, playlists, all results; not on people search or artist pages)
 - the playlist will remain unchanged
 
-## Planned Features
-* sort any page
-* filter reposts on Feed page
-
 ## Changelog
 ### 0.29
 - Disabled extension on `/search/people` and non-search pages (cleans up controls on SPA navigation)
@@ -40,5 +36,3 @@ Greasemonkey script so sort Soundcloud search results by likes
 - Fixed DOM reordering and cross-browser dropdown handling
 - Added **default order** option to restore original SoundCloud sorting
 - Added **Go+** toggle to filter SoundCloud Go+ tracks, albums, and playlist entries
-
-
