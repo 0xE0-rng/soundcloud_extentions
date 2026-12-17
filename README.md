@@ -33,7 +33,7 @@ Greasemonkey script so sort Soundcloud search results by likes
 * filter reposts on Feed page
 
 ## Changelog
-### 0.28
+### 0.29
 - Disabled extension on `/search/people` and non-search pages (cleans up controls on SPA navigation)
 - Fixed sorting on album (`/search/albums`) and playlist (`/search/sets`) search pages
 - Fixed count parsing for `K`/`M` suffixes, locales (`.` and `,`), and zero-count entries

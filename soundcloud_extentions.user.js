@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SoundCloud Extentions
 // @namespace    http://tampermonkey.net/
-// @version      0.28
+// @version      0.29
 // @description  Sorts loaded SoundCloud search results (tracks, albums, playlists) by likes or reposts
 // @author       0xE0-rng
 // @match        https://soundcloud.com/*
@@ -210,11 +210,11 @@
     function createGoFilterToggle() {
         const wrapper = document.createElement('div');
         wrapper.className = 'stream__filter';
-        wrapper.style.cssText = 'display: inline-flex; align-items: center; margin-right: 8px;';
+        wrapper.style.cssText = 'position: static; display: inline-flex; align-items: center; margin-right: 8px;';
 
         const item = document.createElement('div');
         item.className = 'streamFilter__item';
-        item.style.cssText = 'display: inline-flex; align-items: center;';
+        item.style.cssText = 'position: static; display: inline-flex; align-items: center;';
 
         const textLabel = document.createElement('label');
         textLabel.className = 'streamFilter__label sc-type-light sc-text-secondary sc-type-small sc-text-body sc-mr-1x';
